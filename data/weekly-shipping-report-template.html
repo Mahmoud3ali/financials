@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"></head>
+<body style="margin:0;padding:0;font-family:Arial,sans-serif;font-size:14px;color:#222;background:#f5f5f5;">
+
+<!-- Header -->
+<div style="background:#1a1a2e;padding:18px 24px;">
+  <span style="color:#fff;font-size:20px;font-weight:bold;">📦 Weekly Shipping Rating Report</span>
+  <span style="color:#aaa;font-size:13px;margin-left:16px;">{{DATE}}</span>
+</div>
+
+<!-- Verdict Row -->
+<div style="display:flex;gap:0;margin:0;">
+  <div style="flex:1;background:{{TRMD_BG}};color:#fff;padding:14px 24px;text-align:center;">
+    <div style="font-size:12px;text-transform:uppercase;letter-spacing:1px;opacity:0.85;">TRMD — TORM plc (Product Tankers)</div>
+    <div style="font-size:22px;font-weight:bold;margin-top:4px;">{{TRMD_VERDICT}}</div>
+  </div>
+  <div style="flex:1;background:{{GSL_BG}};color:#fff;padding:14px 24px;text-align:center;">
+    <div style="font-size:12px;text-transform:uppercase;letter-spacing:1px;opacity:0.85;">GSL — Global Ship Lease</div>
+    <div style="font-size:22px;font-weight:bold;margin-top:4px;">{{GSL_VERDICT}}</div>
+  </div>
+</div>
+
+<div style="max-width:760px;margin:0 auto;padding:0 16px;">
+
+<!-- Step 1 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid {{STEP1_BORDER}};">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 1 — Freight Rates</div>
+  <p style="margin:0 0 8px;">{{STEP1_BODY}}</p>
+  <span style="display:inline-block;background:{{STEP1_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP1_TAG}}</span>
+</div>
+
+<!-- Step 2 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid {{STEP2_BORDER}};">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 2 — Orderbook % of Fleet</div>
+  <p style="margin:0 0 8px;">{{STEP2_BODY}}</p>
+  <span style="display:inline-block;background:{{STEP2_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP2_TAG}}</span>
+</div>
+
+<!-- Step 3 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid {{STEP3_BORDER}};">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 3 — Fleet Age &amp; Scrapping</div>
+  <p style="margin:0 0 8px;">{{STEP3_BODY}}</p>
+  <span style="display:inline-block;background:{{STEP3_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP3_TAG}}</span>
+</div>
+
+<!-- Step 4 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid {{STEP4_BORDER}};">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 4 — Tonne Miles</div>
+  <p style="margin:0 0 8px;">{{STEP4_BODY}}</p>
+  <span style="display:inline-block;background:{{STEP4_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP4_TAG}}</span>
+</div>
+
+<!-- Step 5 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid {{STEP5_BORDER}};">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 5 — Fleet Utilization</div>
+  <p style="margin:0 0 8px;">{{STEP5_BODY}}</p>
+  <span style="display:inline-block;background:{{STEP5_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP5_TAG}}</span>
+</div>
+
+<!-- Step 6 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid {{STEP6_BORDER}};">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 6 — Shipyard Capacity &amp; Deliveries</div>
+  <p style="margin:0 0 8px;">{{STEP6_BODY}}</p>
+  <span style="display:inline-block;background:{{STEP6_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP6_TAG}}</span>
+</div>
+
+<!-- Step 7 -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid #1a1a2e;">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:6px;">Step 7 — Company News</div>
+  <p style="margin:0 0 6px;"><strong>TRMD (TORM plc):</strong> {{STEP7_TRMD}}</p>
+  <p style="margin:0 0 8px;"><strong>GSL (Global Ship Lease):</strong> {{STEP7_GSL}}</p>
+  <span style="display:inline-block;background:{{STEP7_TAG_BG}};color:#fff;border-radius:4px;padding:3px 10px;font-size:12px;">{{STEP7_TAG}}</span>
+</div>
+
+<!-- Step 7b — Dividend Forecast -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid #1a1a2e;">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:10px;">Step 7b — Dividend Cut Forecast</div>
+
+  <p style="margin:0 0 6px;font-size:13px;"><strong>TRMD (TORM plc)</strong> — Variable dividend, payout ~{{TRMD_PAYOUT_RATIO}} of EPS. Moves directly with freight rates.</p>
+  <table style="width:100%;border-collapse:collapse;margin-bottom:10px;font-size:12px;">
+    <tr style="background:#f0f0f0;">
+      <th style="padding:6px 10px;text-align:left;border:1px solid #ddd;">Scenario</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">MR/LR2 TCE</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Est. Quarterly Div.</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Cut Risk</th>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟢 Bull</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DIV_BULL_TCE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DIV_BULL_AMT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#1a6634;font-weight:bold;">Low</td>
+    </tr>
+    <tr style="background:#fafafa;">
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟡 Base</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DIV_BASE_TCE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DIV_BASE_AMT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#8a6b00;font-weight:bold;">Moderate</td>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🔴 Bear</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DIV_BEAR_TCE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DIV_BEAR_AMT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#7a1a1a;font-weight:bold;">High</td>
+    </tr>
+  </table>
+  <p style="margin:0 0 12px;font-size:12px;color:#555;">{{TRMD_DIV_VERDICT}}</p>
+
+  <p style="margin:0 0 6px;font-size:13px;"><strong>GSL (Global Ship Lease)</strong> — Fixed dividend, payout ~{{GSL_PAYOUT_RATIO}} of EPS. Contract backlog shields near-term.</p>
+  <table style="width:100%;border-collapse:collapse;margin-bottom:10px;font-size:12px;">
+    <tr style="background:#f0f0f0;">
+      <th style="padding:6px 10px;text-align:left;border:1px solid #ddd;">Scenario</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Charter Rate Context</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Est. Annual Div.</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Cut Risk</th>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟢 Bull</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DIV_BULL_CONTEXT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DIV_BULL_AMT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#1a6634;font-weight:bold;">Low</td>
+    </tr>
+    <tr style="background:#fafafa;">
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟡 Base</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DIV_BASE_CONTEXT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DIV_BASE_AMT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#1a6634;font-weight:bold;">Low</td>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🔴 Bear</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DIV_BEAR_CONTEXT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DIV_BEAR_AMT}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#8a6b00;font-weight:bold;">Moderate</td>
+    </tr>
+  </table>
+  <p style="margin:0;font-size:12px;color:#555;">{{GSL_DIV_VERDICT}}</p>
+</div>
+
+<!-- Step 8 — DCF Valuation -->
+<div style="background:#fff;border-radius:6px;margin:16px 0;padding:16px 20px;border-left:4px solid #1a1a2e;">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:10px;">Step 8 — DCF Valuation</div>
+
+  <!-- TRMD DCF -->
+  <p style="margin:0 0 4px;font-size:13px;"><strong>TRMD — TORM plc</strong> &nbsp;|&nbsp; Current price: <strong>{{TRMD_CURRENT_PRICE}}</strong> &nbsp;|&nbsp; Shares: {{TRMD_SHARES}}M &nbsp;|&nbsp; Net Debt: ${{TRMD_NET_DEBT}}M</p>
+  <table style="width:100%;border-collapse:collapse;margin-bottom:12px;font-size:12px;">
+    <tr style="background:#f0f0f0;">
+      <th style="padding:6px 10px;text-align:left;border:1px solid #ddd;">Scenario</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">WACC</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Terminal Growth</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Implied Price</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Upside / (Down)</th>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟢 Bull</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DCF_BULL_WACC}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DCF_BULL_TGR}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;font-weight:bold;">{{TRMD_DCF_BULL_PRICE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#1a6634;font-weight:bold;">{{TRMD_DCF_BULL_UPSIDE}}</td>
+    </tr>
+    <tr style="background:#fafafa;">
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟡 Base</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DCF_BASE_WACC}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DCF_BASE_TGR}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;font-weight:bold;">{{TRMD_DCF_BASE_PRICE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#8a6b00;font-weight:bold;">{{TRMD_DCF_BASE_UPSIDE}}</td>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🔴 Bear</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DCF_BEAR_WACC}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{TRMD_DCF_BEAR_TGR}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;font-weight:bold;">{{TRMD_DCF_BEAR_PRICE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#7a1a1a;font-weight:bold;">{{TRMD_DCF_BEAR_UPSIDE}}</td>
+    </tr>
+  </table>
+
+  <!-- GSL DCF -->
+  <p style="margin:0 0 4px;font-size:13px;"><strong>GSL — Global Ship Lease</strong> &nbsp;|&nbsp; Current price: <strong>{{GSL_CURRENT_PRICE}}</strong> &nbsp;|&nbsp; Shares: {{GSL_SHARES}}M &nbsp;|&nbsp; Net Debt: ${{GSL_NET_DEBT}}M</p>
+  <table style="width:100%;border-collapse:collapse;margin-bottom:8px;font-size:12px;">
+    <tr style="background:#f0f0f0;">
+      <th style="padding:6px 10px;text-align:left;border:1px solid #ddd;">Scenario</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">WACC</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Terminal Growth</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Implied Price</th>
+      <th style="padding:6px 10px;text-align:center;border:1px solid #ddd;">Upside / (Down)</th>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟢 Bull</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DCF_BULL_WACC}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DCF_BULL_TGR}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;font-weight:bold;">{{GSL_DCF_BULL_PRICE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#1a6634;font-weight:bold;">{{GSL_DCF_BULL_UPSIDE}}</td>
+    </tr>
+    <tr style="background:#fafafa;">
+      <td style="padding:6px 10px;border:1px solid #ddd;">🟡 Base</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DCF_BASE_WACC}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DCF_BASE_TGR}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;font-weight:bold;">{{GSL_DCF_BASE_PRICE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#8a6b00;font-weight:bold;">{{GSL_DCF_BASE_UPSIDE}}</td>
+    </tr>
+    <tr>
+      <td style="padding:6px 10px;border:1px solid #ddd;">🔴 Bear</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DCF_BEAR_WACC}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;">{{GSL_DCF_BEAR_TGR}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;font-weight:bold;">{{GSL_DCF_BEAR_PRICE}}</td>
+      <td style="padding:6px 10px;text-align:center;border:1px solid #ddd;color:#7a1a1a;font-weight:bold;">{{GSL_DCF_BEAR_UPSIDE}}</td>
+    </tr>
+  </table>
+  <p style="margin:0;font-size:11px;color:#999;">DCF uses 5-year FCFF projection + Gordon Growth terminal value. Prices fetched at time of run. Not financial advice.</p>
+</div>
+
+<!-- Final Conclusion -->
+<div style="background:#1a1a2e;color:#fff;border-radius:6px;margin:16px 0;padding:18px 20px;">
+  <div style="font-weight:bold;font-size:15px;margin-bottom:8px;">Final Conclusion</div>
+  <p style="margin:0 0 10px;"><strong style="color:{{TRMD_CONCLUSION_COLOR}};">TRMD — {{TRMD_VERDICT_WORD}}.</strong> {{TRMD_CONCLUSION}}</p>
+  <p style="margin:0;"><strong style="color:{{GSL_CONCLUSION_COLOR}};">GSL — {{GSL_VERDICT_WORD}}.</strong> {{GSL_CONCLUSION}}</p>
+</div>
+
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;padding:12px;color:#999;font-size:11px;">
+  Auto-generated | Not financial advice
+</div>
+
+</body>
+</html>

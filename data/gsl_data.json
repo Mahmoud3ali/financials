@@ -1,0 +1,62 @@
+{
+  "_description": "Global Ship Lease (GSL) financial data for investment analysis - FY2025",
+
+  "ratio_analysis": {
+    "income_statement": {
+      "revenue": 766500000,
+      "cost_of_goods_sold": 270000000,
+      "operating_income": 490000000,
+      "ebitda": 521400000,
+      "net_income": 406900000,
+      "interest_expense": 31000000
+    },
+    "balance_sheet": {
+      "total_assets": 2200000000,
+      "current_assets": 350000000,
+      "cash_and_equivalents": 273900000,
+      "accounts_receivable": 45000000,
+      "inventory": 0,
+      "total_equity": 1717000000,
+      "total_debt": 694700000,
+      "current_liabilities": 180000000
+    },
+    "cash_flow": {
+      "operating_cash_flow": 430000000,
+      "total_debt_service": 120000000
+    },
+    "market_data": {
+      "share_price": 37.70,
+      "shares_outstanding": 35770000,
+      "market_cap": 1348000000,
+      "earnings_growth_rate": 0.10
+    }
+  },
+
+  "dcf_valuation": {
+    "historical": {
+      "revenue": [310000000, 370000000, 490000000, 640000000, 711000000, 766500000],
+      "net_income": [15000000, 75000000, 250000000, 380000000, 353600000, 406900000],
+      "net_debt": 420800000,
+      "shares_outstanding": 35770000
+    },
+    "assumptions": {
+      "projection_years": 10,
+      "revenue_growth_rates": [0.00, -0.03, -0.05, -0.05, -0.03, -0.02, 0.02, 0.03, 0.03, 0.02],
+      "fcf_margins": [0.28, 0.26, 0.22, 0.22, 0.23, 0.24, 0.25, 0.26, 0.26, 0.26],
+      "default_revenue_growth": 0.00,
+      "default_fcf_margin": 0.24,
+      "terminal_growth_rate": 0.015,
+      "terminal_ebitda_margin": 0.60,
+      "exit_ev_ebitda_multiple": 5.0,
+      "wacc_inputs": {
+        "risk_free_rate": 0.043,
+        "equity_risk_premium": 0.055,
+        "beta": 1.35,
+        "cost_of_debt": 0.045,
+        "tax_rate": 0.02,
+        "debt_weight": 0.29,
+        "equity_weight": 0.71
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "income_statement": {
+    "revenue": 52017000000,
+    "cost_of_goods_sold": 22000000000,
+    "operating_income": 3100000000,
+    "ebitda": 8700000000,
+    "net_income": 10053000000,
+    "interest_expense": 600000000
+  },
+  "balance_sheet": {
+    "total_assets": 61800000000,
+    "current_assets": 17000000000,
+    "cash_and_equivalents": 6500000000,
+    "accounts_receivable": 4200000000,
+    "inventory": 0,
+    "total_equity": 28083000000,
+    "total_debt": 10521000000,
+    "current_liabilities": 12000000000
+  },
+  "cash_flow": {
+    "operating_cash_flow": 11000000000,
+    "total_debt_service": 1800000000
+  },
+  "market_data": {
+    "share_price": 72.44,
+    "shares_outstanding": 2070000000,
+    "market_cap": 149950800000,
+    "earnings_growth_rate": 18.0
+  }
+}

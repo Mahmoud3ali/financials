@@ -1,0 +1,62 @@
+{
+  "_description": "Alliance Resource Partners LP (ARLP) - DCF Valuation Input - March 2026",
+
+  "ratio_analysis": {
+    "income_statement": {
+      "revenue": 2195000000,
+      "cost_of_goods_sold": 1427750000,
+      "operating_income": 379260000,
+      "ebitda": 698700000,
+      "net_income": 311160000,
+      "interest_expense": 35000000
+    },
+    "balance_sheet": {
+      "total_assets": 2854000000,
+      "current_assets": 620000000,
+      "cash_and_equivalents": 71200000,
+      "accounts_receivable": 210000000,
+      "inventory": 85000000,
+      "total_equity": 1860000000,
+      "total_debt": 468500000,
+      "current_liabilities": 295000000
+    },
+    "cash_flow": {
+      "operating_cash_flow": 590000000,
+      "total_debt_service": 75000000
+    },
+    "market_data": {
+      "share_price": 28.60,
+      "shares_outstanding": 129500000,
+      "market_cap": 3703700000,
+      "earnings_growth_rate": -0.14
+    }
+  },
+
+  "dcf_valuation": {
+    "historical": {
+      "revenue": [1330000000, 1327000000, 1579000000, 2420000000, 2567000000, 2449000000, 2195000000],
+      "net_income": [-129200000, 87000000, 182770000, 586200000, 630120000, 360860000, 311160000],
+      "net_debt": 397290000,
+      "shares_outstanding": 129500000
+    },
+    "assumptions": {
+      "projection_years": 10,
+      "revenue_growth_rates": [-0.05, -0.04, -0.04, -0.05, -0.05, -0.04, -0.03, -0.03, -0.03, -0.03],
+      "fcf_margins": [0.15, 0.15, 0.14, 0.13, 0.13, 0.12, 0.12, 0.11, 0.11, 0.10],
+      "default_revenue_growth": -0.04,
+      "default_fcf_margin": 0.13,
+      "terminal_growth_rate": -0.03,
+      "terminal_ebitda_margin": 0.25,
+      "exit_ev_ebitda_multiple": 4.5,
+      "wacc_inputs": {
+        "risk_free_rate": 0.043,
+        "equity_risk_premium": 0.07,
+        "beta": 1.30,
+        "cost_of_debt": 0.065,
+        "tax_rate": 0.05,
+        "debt_weight": 0.20,
+        "equity_weight": 0.80
+      }
+    }
+  }
+}
