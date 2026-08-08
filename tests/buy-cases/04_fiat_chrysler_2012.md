@@ -74,7 +74,7 @@
 
 ## Expected Gate Outcomes
 
-### Gate 1: Circle of Competence
+### Gate 2: Circle of Competence
 **Expected:** MEDIUM predictability — with an important caveat
 - Auto industry is inherently cyclical and capital-intensive (normally LOW predictability)
 - BUT this is a special situation: the question is not "is the auto industry predictable?" but "will Marchionne hit his publicly stated targets within 2-3 years?"
@@ -82,7 +82,7 @@
 - Predictability of the restructuring outcome: MEDIUM (track record at Fiat is evidence)
 - Agent should still proceed but with wider MoS requirement
 
-### Gate 2: Moat Analysis
+### Gate 3: Moat Analysis
 **Expected:** NARROW moat — but not the primary thesis driver
 - **Intangible asset**: Jeep brand is one of the strongest in automotive globally — true off-road heritage, 70+ years, cannot be replicated
 - **Switching costs**: minimal in autos (you can switch brands)
@@ -90,7 +90,7 @@
 - Agent should note: the moat is narrow but the price is so cheap it doesn't matter — Pabrai's framework explicitly allows for this
 - The Jeep brand is the hidden asset the market is ignoring
 
-### Gate 3: Management Quality
+### Gate 4: Management Quality
 **Expected:** STRONG — this is the core of the thesis
 - Marchionne's track record: turned Fiat from near-bankruptcy in 2004 to profitable, then did the same to Chrysler in 2 years
 - Skin in the game: significant equity ownership
@@ -98,7 +98,7 @@
 - Candor: 2014 Plan is specific, measurable, and publicly committed — he is betting his reputation
 - The key-man risk is real and must be flagged — but it is compensated by the price
 
-### Gate 4: 10-Year Financial Health
+### Gate 5: 10-Year Financial Health
 **Expected:** Short track record but trajectory is what matters here
 - EBIT: -$3.9B → $2B in 2 years — trajectory is the signal, not the absolute number
 - FCF: -$2.6B → $1B in 2 years — same
@@ -106,7 +106,7 @@
 - Revenue nearly tripled in 2 years post-bankruptcy exit
 - Agent should note: this is a 3-year-old company post-restructuring — 10-year ROIC trend is not applicable, but trajectory confirms Marchionne's capability
 
-### Gate 5: Valuation & Margin of Safety
+### Gate 6: Valuation & Margin of Safety
 **Expected:** PASS — extreme value even under conservative assumptions
 - Marchionne's 2014 targets: $4-4.5B net income at 5.5% EBIT margin
 - Even at 50% probability of hitting targets: expected value = $2B earnings × 8x P/E = $16B
@@ -115,7 +115,7 @@
 - Asymmetry (Pabrai test): downside = FCA fails restructuring, stock falls to ~$3 (40% loss); upside = targets hit, stock goes to $25-40 (5-8x). Ratio: 6-10:1
 - This is the textbook Pabrai bet: "Heads I win big, tails I lose a little"
 
-### Gate 6: Decision
+### Gate 7: Decision
 **Expected:** BUY, High Conviction
 - It is a special situation, not a traditional Buffett compounder — agent should flag this distinction
 - Pabrai checklist must flag key-man risk (Marchionne) — but price compensates

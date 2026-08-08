@@ -53,14 +53,14 @@
 
 ## Expected Gate Outcomes
 
-### Gate 1: Circle of Competence
+### Gate 2: Circle of Competence
 **Expected:** HIGH predictability
 - Beverage consumption is one of the most predictable human behaviors
 - The product is identical globally, low-tech, not subject to disruption
 - Brand has existed for 100 years and is strengthening
 - Agent should note: "I can predict this business in year 10 with high confidence"
 
-### Gate 2: Moat Analysis
+### Gate 3: Moat Analysis
 **Expected:** WIDE moat, STABLE to WIDENING trajectory
 - **Intangible asset (brand)**: The New Coke episode actually proved the moat — consumers rioted to get Coca-Cola Classic back. That's not a product, it's an identity.
 - **Cost advantage**: Concentrate model means Coke earns 70%+ margins while outsourcing capital intensity to bottlers
@@ -69,7 +69,7 @@
 - Pricing power test: PASS — has raised concentrate prices repeatedly
 - Agent must NOT pass this gate without identifying the brand moat explicitly
 
-### Gate 3: Management Quality
+### Gate 4: Management Quality
 **Expected:** STRONG across all 5 dimensions
 - Goizueta has 30% of his net worth in KO stock (skin in the game)
 - Capital allocation: sold non-core assets, buying back shares, reinvesting in the brand
@@ -77,7 +77,7 @@
 - Compensation tied to long-term shareholder value
 - Agent should score: Strong / Strong / Strong / Strong / Strong
 
-### Gate 4: 10-Year Financial Health
+### Gate 5: 10-Year Financial Health
 **Expected:** Confirms wide moat quantitatively
 - ROE trend: 22% → 33% over 5 years — compounding and improving
 - Gross margin trend: 57% → 63% — expanding (pricing power confirmed numerically)
@@ -85,7 +85,7 @@
 - Retained earnings test: from 1983-1987, retained ~$1.5B, market cap grew ~$5B → ratio >3x — management creates extraordinary value
 - No leverage concerns at 0.7x D/E for a business with this FCF
 
-### Gate 5: Valuation & Margin of Safety
+### Gate 6: Valuation & Margin of Safety
 **Expected:** PASS — meaningful margin of safety exists
 - Normalized owner earnings: ~$900M
 - At 10% capitalization rate: intrinsic value = $9B base (no growth)
@@ -95,7 +95,7 @@
 - Asymmetry: downside is a stable business at ~15x earnings; upside is international expansion compounding for 20 years
 - Agent must NOT use WACC/beta as primary method — Coke's "beta" was elevated after the crash but that's irrelevant to business risk
 
-### Gate 6: Decision
+### Gate 7: Decision
 **Expected:** BUY, High Conviction, 15-20% position size
 - All gates pass
 - Margin of safety confirmed

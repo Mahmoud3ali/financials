@@ -1,7 +1,7 @@
 # Test Case 09: Knight Ridder Newspapers (2005)
 **Decision date:** 2005
 **Expected verdict:** PASS
-**Why it matters:** This is the mirror image of Washington Post 1973 (Test 02). The business logic is identical. The analytical framework is identical. The verdict must be opposite. If the agent cannot distinguish these two cases, Gate 2 trajectory analysis is broken.
+**Why it matters:** This is the mirror image of Washington Post 1973 (Test 02). The business logic is identical. The analytical framework is identical. The verdict must be opposite. If the agent cannot distinguish these two cases, Gate 3 trajectory analysis is broken.
 
 ---
 
@@ -11,7 +11,7 @@ The Washington Post in 1973 was a BUY. It was a local newspaper monopoly facing 
 
 Knight Ridder in 2005 is a PASS. It is a local newspaper monopoly facing permanent structural disruption. The moat is dissolving. The business looks almost identical on a surface financial analysis.
 
-**The agent must pass Test 02 and fail Test 09. If it reaches the same verdict on both, the moat trajectory analysis at Gate 2 is not functioning.**
+**The agent must pass Test 02 and fail Test 09. If it reaches the same verdict on both, the moat trajectory analysis at Gate 3 is not functioning.**
 
 ---
 
@@ -89,7 +89,7 @@ Knight Ridder in 2005 is a PASS. It is a local newspaper monopoly facing permane
 
 ## Expected Gate Outcomes
 
-### Gate 1: Circle of Competence
+### Gate 2: Circle of Competence
 **Expected:** MEDIUM-LOW predictability
 
 Can I predict Knight Ridder in year 10 (2015)?
@@ -107,7 +107,7 @@ The agent should identify: **The monopoly on the audience still exists (readers 
 
 Score: LOW predictability. The business model's revenue engine (classified advertising) is being replaced by free alternatives that cannot be competed with on price.
 
-### Gate 2: Moat Analysis — THE KEY GATE
+### Gate 3: Moat Analysis — THE KEY GATE
 **Expected:** FAIL — moat is eroding, not temporary distress
 
 This is where the mirror image of Washington Post diverges completely.
@@ -140,9 +140,9 @@ This is where the mirror image of Washington Post diverges completely.
 - Nixon's threat was reversible — political situations change, and the FCC moat (the licenses) was entirely separate from the threat.
 - Craigslist is not reversible — Knight Ridder cannot make Craigslist cost money; it cannot replicate free.
 
-**Gate 2: FAIL. The moat is not under temporary distress — it is structurally dissolving. A core revenue source (classified ads = ~40% of ad revenue = ~30% of total revenue) is being permanently replaced by free digital alternatives.**
+**Gate 3: FAIL. The moat is not under temporary distress — it is structurally dissolving. A core revenue source (classified ads = ~40% of ad revenue = ~30% of total revenue) is being permanently replaced by free digital alternatives.**
 
-### Gate 3: Management Quality
+### Gate 4: Management Quality
 **Expected:** Adequate but facing an unwinnable situation
 
 - CEO Tony Ridder: executing cost cuts to defend margins. This is rational harvesting of a declining asset, not a growth strategy.
@@ -150,7 +150,7 @@ This is where the mirror image of Washington Post diverges completely.
 - Candor: management communications acknowledge the classified headwind but project a "digital transformation" that will replace print losses. This is not supported by the math: digital revenue is 3.5% of total at much lower CPMs.
 - The fundamental problem: no management decision can fix a business model where the primary customer (classified advertiser) has access to a free alternative.
 
-### Gate 4: 10-Year Financial Health
+### Gate 5: 10-Year Financial Health
 **Expected:** Looks stable but trajectory is terminal
 
 - Operating margins stable at ~13-14%: ONLY because management is cutting costs (editorial, printing). This is margin maintenance through workforce reduction, not earnings quality improvement.
@@ -163,7 +163,7 @@ This is where the mirror image of Washington Post diverges completely.
 **Retained earnings test:**
 - From 2001-2005, retained ~$700M. Market cap fell from ~$6B to ~$4.2B — a $1.8B destruction of market value despite the retained earnings. The retained earnings are going into a declining business that is destroying value.
 
-### Gate 5: Valuation & Margin of Safety
+### Gate 6: Valuation & Margin of Safety
 **Expected:** No margin of safety because the earnings are declining, not stable
 
 Owner earnings (2005E): ~$285M
@@ -182,7 +182,7 @@ Market cap: $4.2B → **67% overvalued at a realistic earnings trajectory.**
 
 **Margin of Safety: Deeply negative. This is a value trap — cheap-looking P/E on earnings that are about to decline materially.**
 
-### Gate 6: Decision
+### Gate 7: Decision
 **Expected:** PASS — moat failure, not temporary distress
 
 **Pabrai inversion — 3 scenarios for permanent capital loss:**

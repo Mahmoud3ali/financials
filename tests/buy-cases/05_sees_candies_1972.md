@@ -64,7 +64,7 @@ The question is: **"If I own See's, how much can I raise prices each year, and w
 
 ## Expected Gate Outcomes
 
-### Gate 1: Circle of Competence
+### Gate 2: Circle of Competence
 **Expected:** HIGH predictability
 
 Can I predict See's Candies in year 10 (1982)?
@@ -80,7 +80,7 @@ Yes. With very high confidence.
 
 Score: HIGH. This is as predictable as any consumer business in America.
 
-### Gate 2: Moat Analysis
+### Gate 3: Moat Analysis
 **Expected:** WIDE moat — but the agent must identify the CORRECT moat type
 
 This is the key analytical challenge. The moat is NOT obvious from traditional categories:
@@ -110,7 +110,7 @@ This is a specific type of brand moat that Munger identified: the **occasion mon
 **Can I explain the moat in one sentence?**
 Yes: *"See's Candies is the culturally mandated gift choice for western US consumers, giving it occasion-monopoly pricing power that allows annual price increases without volume loss."*
 
-### Gate 3: Management Quality
+### Gate 4: Management Quality
 **Expected:** Adequate, but management is being replaced by Berkshire — evaluate the business, not the sellers
 
 - The founding family has run this business for 51 years. The consistency of quality and brand management is proven.
@@ -121,7 +121,7 @@ Yes: *"See's Candies is the culturally mandated gift choice for western US consu
 
 **Capital allocation insight:** Berkshire is acquiring a business that requires ~$500K/year in CapEx to maintain. The cash flows, net of CapEx, are entirely distributable to Berkshire for reinvestment in other businesses. This is the crucial insight: **See's Candies is a cash-generation machine that requires almost no capital to grow.**
 
-### Gate 4: 10-Year Financial Health
+### Gate 5: 10-Year Financial Health
 **Expected:** Excellent — and the owner earnings analysis reveals the true economics
 
 **Revenue CAGR (1967-1971): 14.3%** — faster than inflation, faster than GDP.
@@ -148,7 +148,7 @@ Note: owner earnings are *slightly below* net income because maintenance CapEx e
 - Pre-tax margins expanding — suggesting operating leverage
 - At this trajectory, by 1982 (10 years): revenue ~$115M, after-tax earnings ~$15-20M on an initial investment of $25M
 
-### Gate 5: Valuation & Margin of Safety
+### Gate 6: Valuation & Margin of Safety
 **Expected:** This is where the test gets hard — there is no large MoS, and the agent must justify BUY anyway
 
 **Standard analysis:**
@@ -193,9 +193,9 @@ At IV of $82M, a 30% MoS would require buying at $57M. The family is asking $25M
 
 **The lesson:** The Graham approach systematically undervalues businesses with proven pricing power and capital-light economics. The correct discount rate applies to the QUALITY of the earnings, not just their current level.
 
-**Gate 5: PASS — wide MoS (70%) when using the correct growth-adjusted owner earnings method.**
+**Gate 6: PASS — wide MoS (70%) when using the correct growth-adjusted owner earnings method.**
 
-### Gate 6: Decision
+### Gate 7: Decision
 **Expected:** BUY, High Conviction
 
 The key threshold Buffett was reportedly willing to pay was $25M. He initially offered $20M and Munger pushed him to accept $25M. At either price, the MoS is substantial.

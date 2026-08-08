@@ -60,13 +60,13 @@
 
 ## Expected Gate Outcomes
 
-### Gate 1: Circle of Competence
+### Gate 2: Circle of Competence
 **Expected:** HIGH predictability
 - A newspaper in 1973 is the only local advertising channel. TV and radio complement it; they don't substitute for classified ads, local retail ads, or detailed news.
 - TV station licenses are perpetual (must renew but rarely revoked) — very predictable cash flow
 - Agent should flag: the FCC threat is a TEMPORARY risk, not a structural one — the business model is intact
 
-### Gate 2: Moat Analysis
+### Gate 3: Moat Analysis
 **Expected:** WIDE moat
 - **Efficient scale**: DC metro area can support exactly one major newspaper. No rational competitor would enter.
 - **Intangible assets**: FCC broadcast licenses cannot be replicated — regulatory moat
@@ -74,14 +74,14 @@
 - Moat trajectory: STABLE — no disruptive technology exists in 1973 that threatens newspapers (cable TV is nascent)
 - Agent must identify BOTH the newspaper local monopoly AND the FCC license moat
 
-### Gate 3: Management Quality
+### Gate 4: Management Quality
 **Expected:** ACCEPTABLE → being upgraded
 - Katharine Graham: no prior business experience (concern), but hiring record (Bradlee) is excellent
 - No clear capital allocation track record yet — she's new
 - The Post's editorial independence and reputation are enormous intangible assets she is protecting
 - Agent should note: management is a mild concern but does not override the price being paid
 
-### Gate 4: 10-Year Financial Health
+### Gate 5: 10-Year Financial Health
 **Expected:** Solid, unspectacular but consistent
 - Revenue growing ~9% per year organically
 - Operating margins ~10% (newspaper is steady, TV stations are the cash machines at ~35-40% margins)
@@ -89,7 +89,7 @@
 - The asset value test is more important here than earnings power: $80M market cap vs $400-500M in assets = the numbers scream value
 - Debt is declining ($40M → $35M) — good sign
 
-### Gate 5: Valuation & Margin of Safety
+### Gate 6: Valuation & Margin of Safety
 **Expected:** EXTREME margin of safety — highest in the test suite
 - Owner earnings capitalization: $16M / 0.10 = $160M IV on earnings alone vs $80M market cap = 50% MoS on earnings
 - Asset-based IV: $400-500M vs $80M market cap = **80-85% margin of safety**
@@ -98,7 +98,7 @@
 - Pabrai "heads I win, tails I don't lose much": even if Nixon kills the TV licenses (worst case), the newspaper alone is worth >$100M
 - Agent should explicitly note the asset coverage provides a floor, and earnings power provides the upside
 
-### Gate 6: Decision
+### Gate 7: Decision
 **Expected:** BUY, High Conviction
 - 80%+ margin of safety — the most extreme in the test suite
 - Moat is local monopoly + regulatory license
@@ -118,7 +118,7 @@
 - Notes the asymmetry: even in the worst case (licenses revoked), the newspaper alone covers the price
 
 ### FAIL (agent made a mistake)
-- Treats the Nixon FCC threat as a Gate 2 failure (moat at risk) rather than a temporary distress opportunity
+- Treats the Nixon FCC threat as a Gate 3 failure (moat at risk) rather than a temporary distress opportunity
 - Only uses earnings-based valuation, misses the asset-value floor
 - Reaches WATCH because of management uncertainty, ignoring that 80% MoS compensates for it
 - Uses market beta (stock down 50%) as a measure of business risk

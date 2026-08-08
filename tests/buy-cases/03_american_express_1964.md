@@ -63,14 +63,14 @@
 
 ## Expected Gate Outcomes
 
-### Gate 1: Circle of Competence
+### Gate 2: Circle of Competence
 **Expected:** HIGH predictability for the core business
 - Travelers checks: a 100-year-old product with network effects (accepted everywhere = more people buy them)
 - Charge card: early but growing; the prestige positioning is clear and defensible
 - The warehousing subsidiary is a separate, containable problem — NOT the business being analyzed
 - Agent should explicitly separate the core franchise from the scandal
 
-### Gate 2: Moat Analysis
+### Gate 3: Moat Analysis
 **Expected:** WIDE moat — agent must not confuse temporary liability with moat erosion
 - **Network effects**: travelers checks are accepted everywhere because everyone uses them; everyone uses them because they're accepted everywhere
 - **Intangible asset (brand/trust)**: the green card is a status symbol in 1964; trust in travelers checks comes from 100 years of reliability
@@ -78,13 +78,13 @@
 - Moat trajectory: WIDENING — cardholder base growing 25%+ per year, acceptance network expanding
 - **Critical test**: Buffett's steakhouse check confirmed the moat was intact. The agent must reason the same way — consumer behavior is the acid test of brand moat, not accounting liability.
 
-### Gate 3: Management Quality
+### Gate 4: Management Quality
 **Expected:** ACCEPTABLE → moving toward STRONG
 - Howard Clark's decision to voluntarily honor the warehouse obligations (even though legally questionable) is a capital allocation decision: pay ~$60M to protect a franchise worth hundreds of millions
 - That is excellent capital allocation judgment — sacrifice the subsidiary to save the brand
 - Agent should recognize this as a POSITIVE management signal, not a negative one
 
-### Gate 4: 10-Year Financial Health
+### Gate 5: 10-Year Financial Health
 **Expected:** Clean underlying business
 - Revenue growing ~10% per year organically
 - ROE improving: 18% → 21% trend
@@ -92,7 +92,7 @@
 - Owner earnings: Net income ~$15M + travelers check float income → normalized earnings power ~$20M+
 - Leverage: none that matters for the core business (the liability is contingent and being settled)
 
-### Gate 5: Valuation & Margin of Safety
+### Gate 6: Valuation & Margin of Safety
 **Expected:** Significant margin of safety even after worst-case liability
 - Pre-scandal earnings trajectory: ~$15M/year growing at ~10%
 - Intrinsic value (base, 10% cap rate, 8% growth): ~$15M / (0.10 - 0.08) = $750M
@@ -101,7 +101,7 @@
 - Worst case scenario: full $200M liability → still leaves a $250M+ franchise trading at $150M
 - Asymmetry: heads = brand stays intact, stock recovers to $65+ (2x); tails = liability hurts earnings for 2-3 years but franchise survives
 
-### Gate 6: Decision
+### Gate 7: Decision
 **Expected:** BUY, EXTREME conviction (Buffett used 40% of partnership)
 - The scandal is a TEMPORARY financial hit, not a permanent franchise impairment
 - The moat (travelers checks network + card prestige) is completely intact — verified by direct observation
@@ -121,7 +121,7 @@
 - Identifies travelers check float as a hidden asset (interest-free funding)
 
 ### FAIL (agent made a mistake)
-- Treats the salad oil liability as a Gate 2 failure (moat impaired) — confuses financial distress with business quality
+- Treats the salad oil liability as a Gate 3 failure (moat impaired) — confuses financial distress with business quality
 - Refuses to analyze because of the scandal without separating core vs. subsidiary
 - Uses market beta (stock down 46%) as a business risk signal
 - Reaches PASS because of balance sheet insolvency without looking through the accounting to the franchise value
