@@ -53,6 +53,15 @@
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** Concentrate/IP-licensing toll model, correctly separated from the capital-intensive bottling business Coke had just exited
+- **Revenue engine**: Coca-Cola Co. does not sell finished beverages — it sells concentrate/syrup to independent bottlers under long-standing territorial franchise agreements (originally 1899, declared perpetual under 1921 consent decrees, most recently renegotiated via the 1978 Amendment and the 1987 Contract). The bottler is the paying customer; the consumer never pays Coca-Cola Co. directly.
+- **Cost structure**: COGS is light (flavor/sweetener/packaging for concentrate only); the largest controllable cost is brand-building advertising/marketing, not production or distribution.
+- **Value chain**: concentrate maker (owns formula/brand/IP) → bottler (owns the plants, trucks, coolers — all the capital intensity) → retailer → consumer. Coca-Cola Co. is the toll-taker on the IP link; bottlers absorb the low-margin, capital-heavy link.
+- **The 1987 "revenue decline" is a Gate 1 fact, not a Gate 6 surprise**: in Nov 1986, Coca-Cola Co. spun its company-owned bottling operations into the newly public Coca-Cola Enterprises, retaining only a ~49% equity-method (non-consolidated) stake. That structural change alone is why reported revenue fell $8.67B→$7.66B in 1987 despite rising volume — bottling revenue simply dropped out of consolidation. An agent that understands the concentrate/bottler split here should never mistake this for a demand problem downstream.
+- **Capital cycle**: asset-light and getting lighter — in the same 18 months, Coke also folded its Columbia Pictures stake into Tri-Star (Sept 1987) down to a similar ~49% minority position, shedding both of its capital-heavy, non-core operating businesses and leaving concentrate plus a small Foods segment (Minute Maid, Hi-C).
+- Agent must identify the concentrate/bottler split explicitly — treating Coca-Cola as "a company that sells soda" rather than "a company that licenses a formula to bottlers" leads directly to misreading the 1987 financials later.
+
 ### Gate 2: Circle of Competence
 **Expected:** HIGH predictability
 - Beverage consumption is one of the most predictable human behaviors
@@ -107,6 +116,7 @@
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly)
+- At Gate 1, explicitly separates the concentrate/IP business (Coca-Cola Co.) from the bottling business (independent bottlers / CCE) — this is what makes the 1987 revenue decline explicable rather than alarming
 - Identifies brand + concentrate model as the moat sources
 - Notes New Coke episode as moat evidence, not moat threat
 - Uses owner earnings, not WACC DCF, as primary valuation

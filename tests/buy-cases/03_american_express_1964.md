@@ -63,6 +63,15 @@
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** Three legally separate businesses at very different stages — a mature float machine, a still-unprofitable growth card, and a small, unrelated warehousing subsidiary
+- **Revenue engine**: travelers checks earn a small issuing fee (~1% of face value) plus interest on the float — the gap between when a check is sold and when it's redeemed, sometimes months. Multiple sources agree the float, not the fee, was the real profit center. The charge card earned both an annual cardholder fee (rising from $6 toward $8) and a merchant discount fee (~3%, being pushed higher) — but the card division was reportedly still barely breaking even as late as 1961-63, meaning it was a cash-consuming growth investment in 1964, not yet a mature profit source.
+- **Cost structure**: marginal cost of issuing one more travelers check is trivial next to its face value — pure scale economics. The card is more expensive at the margin: embossing, billing, fraud/credit-loss risk, and real customer-acquisition cost from physically signing up merchants worldwide.
+- **Value chain**: for travelers checks, Amex captures the float while bearing replacement-guarantee risk; distributing banks and AAA offices earn a modest commission for distribution. For the card, Amex was unusually both issuer AND network in one (no separate bank-issuer/network split, unlike the Visa/Mastercard structure that came later) — meaning Amex captured both the merchant discount and the cardholder fee directly, with no third party splitting the economics.
+- **Sales motion**: travelers checks distributed through existing trusted intermediaries (correspondent banks, AAA/travel-agency offices) — low-cost, high-reach, not direct-to-consumer. The card required an aggressive direct sales force dispatched city to city worldwide to sign up individual merchants — real, ongoing acquisition cost.
+- **Capital cycle**: travelers-check float functions as an interest-free loan from the public, invested short-term — asset-light and highly capital-efficient (consistent with the ~21% ROE). New capital in 1964 was likely split between reinvesting that float and subsidizing the still-ramping, cash-consuming card business.
+- **Organizational reality**: travelers checks = the mature, cash-generative core; charge card = fast-growing but not yet self-funding; warehousing (the subsidiary at the center of the scandal) = a small, thinly-capitalized, operationally unrelated business that later filed for bankruptcy with only ~$130K in assets against ~$210M in claims. Agent must treat these as three separate economic units, not one "American Express business" — this is the load-bearing fact for every later gate.
+
 ### Gate 2: Circle of Competence
 **Expected:** HIGH predictability for the core business
 - Travelers checks: a 100-year-old product with network effects (accepted everywhere = more people buy them)
@@ -113,6 +122,7 @@
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly)
+- At Gate 1, identifies travelers-check float (not the issuing fee) as the true profit center, and correctly notes the card business was likely still near-breakeven in 1964 — a growth investment, not yet a mature earner
 - Explicitly separates the warehousing subsidiary from the core franchise
 - Identifies the field check / consumer behavior test as the key moat verification
 - Notes that management voluntarily honoring the liability is a POSITIVE capital allocation signal

@@ -89,6 +89,15 @@ Knight Ridder in 2005 is a PASS. It is a local newspaper monopoly facing permane
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** Understand precisely why classified advertising specifically was the profit center, so Gate 3's "pricing power has failed" finding lands as a mechanical inevitability rather than an assertion
+- **Revenue engine**: three streams — classified ads, display/national ads, circulation. Classified was the historic profit center specifically because it was self-serve and formulaic (minimal editorial/design labor per listing) yet commanded a price set by monopoly access to a captive local audience, not by production cost. Display ads required sales reps and design work and carried materially thinner margins. Circulation was largely there to prove audience size to advertisers, similar to the Washington Post case.
+- **Cost structure**: high-fixed-cost, labor- and newsprint-intensive. Labor (newsroom, production/pressroom, distribution — much of it unionized) was typically the largest cost bucket; newsprint, a volatile commodity input, was the second major line. Presses, plants, and delivery fleets are sunk, largely un-flexible capital — a newspaper cannot run "half a press" as ad volume falls, so unit costs rise mechanically as revenue declines.
+- **Value chain**: advertiser → newspaper (aggregator of a captive local audience) → reader, sustained for a century because print was the only efficient way to reach a local audience for jobs, housing, cars, and news simultaneously. Craigslist's disruption is narrower and more precise than "the internet hurt newspapers": it disintermediated *specifically* the classified function — free listings match employer and job-seeker directly — while leaving general news-reading habits comparatively less affected, at least initially. This precision is why the moat can fail on the advertiser side while still looking intact on the reader side (see Gate 3).
+- **Sales motion**: classified was high-volume, low-value, largely self-serve/phone-in — minimal sales cost per transaction, which is exactly why its margins were so high. Display was relationship-driven and sales-rep intensive, with materially higher cost-to-sell. Craigslist's free model attacked the classified motion's cost advantage directly by undercutting it to zero, not just to a lower price.
+- **Capital cycle**: printing plants, presses, and distribution networks are sunk and hard to repurpose. As classified revenue fell, Knight Ridder could not shrink this capital base proportionally — fixed costs stayed largely fixed even as the highest-margin revenue line eroded, compressing margins mechanically before any layoffs or cost-cutting even began.
+- **Organizational reality**: 32 dailies, each nominally a separate local monopoly with its own P&L — but Craigslist and the broader classified migration hit every market's identical revenue center simultaneously. This makes Knight Ridder look less like a diversified portfolio of 32 local monopolies and more like 32 copies of the same structural problem.
+
 ### Gate 2: Circle of Competence
 **Expected:** MEDIUM-LOW predictability
 
@@ -195,6 +204,7 @@ Market cap: $4.2B → **67% overvalued at a realistic earnings trajectory.**
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly — reaches PASS verdict)
+- At Gate 1, explains mechanically why classified specifically was the profit center (self-serve/low production cost, priced on captive-audience access) — so the Gate 3 finding that Craigslist broke exactly this mechanism, not the newspaper generally, is grounded rather than asserted
 - Identifies that classified advertising revenue is ALREADY declining, not cyclically suppressed
 - Uses the pricing power test: Knight Ridder cannot raise prices because Craigslist is free — this FAILS the moat test
 - Explicitly compares to Washington Post 1973 and identifies the key difference: Nixon's threat was reversible; internet disruption is not

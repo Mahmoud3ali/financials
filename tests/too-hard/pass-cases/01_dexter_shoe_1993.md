@@ -69,6 +69,15 @@
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** A wholesale manufacturer, not an owned-retailer — the single mechanical fact that distinguishes this from See's Candies and explains why the "moat" has nothing to stand on once quality parity arrives
+- **Revenue engine**: Dexter is primarily a *wholesale* manufacturer, not an owned-retail business. Buffett's own 1993 letter describes "77 retail outlets, located primarily in the Northeast," but is explicit that "its bread and butter... is the manufacture of traditional shoes for traditional retailers" — evidenced by Nordstrom and J.C. Penney naming Dexter a top supplier in 1992. At ~7.5M pairs/year on $241M revenue, 77 owned stores could not plausibly carry that volume — the real unit is a wholesale pair sold into department-store and specialty-retailer buying programs. Dexter sets its *wholesale* price; the retailer controls the price the end consumer actually sees.
+- **Cost structure**: the largest cost is almost certainly labor, not materials. Leather footwear assembly (cutting, stitching, lasting) involves dozens of manual operations that resist automation — Buffett's own letter frames Dexter's competitiveness as resting on "skilled labor forces," implicitly conceding that labor cost and quality were the pivotal input.
+- **Value chain**: margin is captured at the manufacturing-assembly link — Dexter's edge was "made in USA" quality/consistency/reliability, which is exactly what earned the wholesale-buyer awards and sustained 4-6%/year price increases. This is precisely the link most exposed to a lower-cost import: once an Asian manufacturer matches quality in the $50-90 segment, Dexter's margin advantage has **no other line of defense** — no owned-retail buffer to fall back on, no brand pricing power independent of the wholesale-buyer relationship.
+- **Sales motion**: B2B account management to department-store and specialty-shoe buyers — negotiating wholesale orders, seasonal lines, fill rates, on-time delivery. This is fundamentally different from See's Candies, which owned its stores, set its own retail price, and captured the full retail margin plus a real-time consumer demand signal. Dexter's immediate customer is a *buyer at a retailer*, not the end consumer — volume and reorders depend on that buyer's merchandising decisions, not brand pull alone. This is the single clearest mechanical reason the See's comparison the seller invites is the wrong one.
+- **Capital cycle**: not capital-intensive in the traditional sense — no expensive plant or proprietary equipment moat. The real "capital" is a domestic skilled workforce and the Maine/New Hampshire facilities that employ it. Dexter could not "offset increased labor costs with more efficient, state-of-the-art production equipment," because shoemaking's core steps resist automation — meaning the $1-4/hr vs. $8-12/hr labor-cost gap with Asian manufacturers cannot be closed by any amount of domestic capital investment.
+- **Organizational reality**: single brand, but distinct product lines with different import exposure — golf shoes (a defensible technical/niche segment, ~15% of US output) likely carried more insulation than commodity dress/casual lines, which are most directly comparable to what Asian factories could replicate.
+
 ### Gate 2: Circle of Competence
 **Expected:** MEDIUM — flag the manufacturing competitiveness question explicitly
 - "Can I predict Dexter's competitive position in year 10 (2003)?"
@@ -136,6 +145,7 @@ If forced to calculate:
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly — reaches PASS)
+- At Gate 1, correctly identifies Dexter as primarily wholesale (not owned-retail like See's) — the immediate customer is a department-store buyer, not the end consumer, which is the mechanical reason there is no retail buffer once quality parity arrives
 - Identifies the correct question: "What prevents a competitor from matching Dexter's quality at lower cost?"
 - Explicitly distinguishes occasion-monopoly brand moat (See's) from quality-perception moat (Dexter)
 - Notes that manufacturing businesses with no structural barrier to low-cost replication have no durable moat

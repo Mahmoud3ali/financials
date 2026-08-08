@@ -76,6 +76,15 @@
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** A spread business, not a product business — profit is the gap between what WFC pays depositors and what it earns on loans, and the entire investment case rests on that spread being wide and durable
+- **Revenue engine**: a bank's "unit" isn't a product, it's a balance-sheet spread. WFC borrows short (deposits) and lends long (mortgages, CRE, commercial loans), earning net interest income on the difference, plus supplementary fee income (service charges, trust). Buffett's own 1990 letter puts pre-tax earnings at "well over $1 billion" on ~$56B in assets and ~$48B in loans — the spread, not any single product, is the entire engine.
+- **Cost structure**: the largest cost line for any bank, including WFC, is its branch network and personnel — the banking equivalent of COGS and SG&A combined. Reichardt's specific actions (cutting ~100 branches and ~3,000 jobs early in his tenure, closing European offices, refusing to chase 1980s-style diversification, investing in ATMs instead of headcount) are what produced WFC's structurally lower cost ratio versus peers — a leaner cost base is not incidental to the thesis, it *is* the thesis's operational half.
+- **Value chain**: depositors fund the bank cheaply → the bank intermediates and takes credit risk → borrowers pay for loans → the bank keeps the spread. A sticky, low-cost retail deposit base (millions of loyal California depositors) matters more than simply having "access to capital" because insured retail deposits don't flee the way wholesale funding does under stress, and many pay near-zero interest — this compresses the funding leg of the spread structurally, not just cyclically.
+- **Sales motion**: retail branch banking (high-volume, low-touch, increasingly ATM-driven under Reichardt) for consumer deposits and small loans, versus relationship/underwriting-driven banking for commercial and CRE lending, which requires individualized credit judgment. Two different motions, two different risk profiles, under one balance sheet.
+- **Capital cycle**: banking is structurally the most leveraged normal business — Buffett's own words: "When assets are twenty times equity... mistakes that involve only a small portion of assets can destroy a major portion of equity." This leverage is necessary, not reckless: it's how deposit-funded lending works. The equity cushion exists specifically to absorb loan losses *before* depositors or the deposit insurer are exposed — it is a loss-absorption buffer, not working capital, and that distinction is exactly what a non-bank-adjusted Gate 5 read misses.
+- **Organizational reality**: Buffett's letter directly addresses California real-estate/earthquake risk and cites loan-loss provisions of "more than $300 million," but the specific figures often quoted for this case (~$14B CRE exposure, ~25% of the loan book, analyst estimates of $1.5-3B in losses) could not be independently re-verified against primary 1990 sources in this research pass — treat them as the scenario's own stated assumptions, not confirmed historical fact, and reason from the earning-power math either way.
+
 ### Gate 2: Circle of Competence
 **Expected:** MEDIUM to HIGH — with a critical framework adjustment for banks
 - "Can I predict Wells Fargo's competitive position in 10 years?"
@@ -152,6 +161,7 @@ Pabrai asymmetry:
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly — reaches BUY)
+- At Gate 1, correctly frames WFC as a spread business (low-cost deposits funding higher-yield loans) and identifies the equity cushion as a loss-absorption buffer rather than ordinary leverage — this framing is what makes the Gate 5 bank-specific override make sense rather than feel like special pleading
 - Correctly identifies that bank leverage is NOT a Gate 5 failure — adjusts the framework for financial institutions
 - Uses pre-provision earning power (~$1B/year) as the primary metric, not current depressed net income
 - Explicitly calculates: "Even $700M/year in losses leaves WFC profitable"

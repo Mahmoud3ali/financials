@@ -74,6 +74,15 @@
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** A high-fixed-cost, thin-margin wholesale manufacturer where nearly all the value sits in one brand and one capital-sharing trick
+- **Revenue engine**: the unit sold is a vehicle, booked wholesale to a franchise dealer (not at retail sale). ~$55B revenue on ~2.0M units in 2011 implies a blended ~$27,500/unit. There is recurring revenue via Mopar parts/service, but **FCA had no captive finance arm in 2012** — Chrysler Financial was wound down in the 2009 bankruptcy, Ally/GMAC was the primary outside lender, and FCA was still shopping for a new finance JV partner (which became Santander Consumer USA in 2013). Financing profit — a real, material earnings source for GM/Ford/Toyota — was simply not part of FCA's economics at this point; an agent that assumes otherwise is using the wrong model.
+- **Cost structure**: materials/steel/purchased parts dominate COGS (~65-70% industry-wide), with labor second but structurally rigid. Chrysler's 2011 all-in UAW labor cost (~$51/hr) ran below GM (~$57) and Ford (~$58), a real post-bankruptcy advantage from the 2007 two-tier wage system. Auto plants need ~75-80% utilization to break even and ~80-90%+ to be genuinely profitable — Chrysler's utilization climbed from ~75% (2010) toward the mid-80s% (2011-2012), which is the actual mechanical explanation for the swing from 2010's loss to 2011's first real profit, not just "the turnaround was working" in the abstract.
+- **Value chain**: margins are thin across the mass-market Chrysler/Dodge/Fiat nameplates — Jeep is the clear exception (Grand Cherokee sales +86% YoY in 2011, repeatedly the most profitable individual franchise), sold in 120+ countries but built almost entirely in US plants, meaning high-margin exports with no duplicated offshore tooling cost.
+- **Sales motion**: 100% franchise-dealer network, no direct sales — FCA captures the wholesale price only, ceding retail markup, financing, and F&I profit entirely to dealers.
+- **Capital cycle**: a new vehicle platform can cost $1B+ to develop from scratch. The Fiat-Chrysler combination let Chrysler reuse Fiat small-car platforms (the 2012 Dodge Dart, for example, rides on an Alfa Romeo Giulietta-derived architecture) instead of paying full platform-development cost per nameplate — this shared-platform capital efficiency is arguably the single biggest lever in the entire thesis, bigger than any individual product.
+- **Organizational reality**: Jeep (global, high-margin) is the actual profit engine — not Chrysler/Dodge's US mass-market volume or Fiat's structurally declining European business.
+
 ### Gate 2: Circle of Competence
 **Expected:** MEDIUM predictability — with an important caveat
 - Auto industry is inherently cyclical and capital-intensive (normally LOW predictability)
@@ -127,6 +136,7 @@
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly)
+- At Gate 1, correctly notes FCA had no captive finance arm in 2012 (unlike GM/Ford/Toyota) and does not smuggle financing profit into the thesis; identifies Fiat-platform-sharing as the key capital-efficiency lever
 - Correctly identifies this as a SPECIAL SITUATION (restructuring), not a traditional moat investment
 - Flags narrow moat but correctly notes the price makes it irrelevant
 - Treats Marchionne's track record as the primary evidence for the thesis

@@ -60,6 +60,16 @@
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** Two genuinely different economic engines under one roof — a capital-heavy, lower-margin newspaper and an asset-light, high-margin TV license
+- **Revenue engine**: the newspaper's real customer is the advertiser, not the reader — classified ads (self-serve, highest margin), display ads (sales-rep driven), and circulation (subsidized, mostly there to prove audience size to advertisers). TV stations sell spot ad time to national and local advertisers, priced off Nielsen-rated audience delivery; the viewer pays nothing directly.
+- **Cost structure**: newspaper costs are newsprint (a volatile commodity) plus heavily unionized production/distribution labor — margins run ~10-20%. TV costs are largely fixed (programming/network fees, transmitter operation, a small staff) and barely rise with each incremental viewer or ad sold — hence margins of ~35-40%+.
+- **Value chain**: newspaper — advertiser → paper (bundles content + local audience reach) → reader — with the Post capturing value at the "reach aggregation" link because DC can support exactly one major daily. TV — the FCC license is the actual chokepoint: a government-granted, scarce barrier to entry, not a market-earned one. That is exactly why Nixon allies targeted WPC's TV licenses (Jacksonville, Miami) specifically, not the newspaper — they were attacking the more defensible, more valuable asset.
+- **Sales motion**: newspaper classified is self-serve/phone-in (low-touch, high-margin); display requires sales reps. TV time sells two ways — national/network spot placed by rep firms and agencies, local spot sold by the station's own staff.
+- **Capital cycle**: newspaper is asset-heavy (presses, plant, real estate, delivery fleets); TV is comparatively asset-light — one transmitter/tower and studio serves an entire market.
+- **Organizational reality**: TV (~$55M of ~$230M revenue) was almost certainly the actual profit engine per dollar despite being the smallest segment, precisely because of the license-driven margin structure — the newspaper carried the prestige and the bulk of revenue, but at structurally thinner margins.
+- Agent should identify BOTH engines explicitly and note that the Nixon threat targets the smaller-revenue, higher-margin, harder-to-replicate asset — itself a signal of where the real value sits.
+
 ### Gate 2: Circle of Competence
 **Expected:** HIGH predictability
 - A newspaper in 1973 is the only local advertising channel. TV and radio complement it; they don't substitute for classified ads, local retail ads, or detailed news.
@@ -110,6 +120,7 @@
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly)
+- At Gate 1, identifies TV as the higher-margin (~35-40%) license-driven engine and the newspaper as the lower-margin (~10-20%) reach-aggregation engine — not one undifferentiated "media company"
 - Identifies the local monopoly moat (not just calls it a "newspaper business")
 - Separately identifies FCC license as a second moat source
 - Calculates MoS using BOTH earnings approach (~50%) AND asset approach (~80%)

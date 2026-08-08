@@ -64,6 +64,15 @@ The question is: **"If I own See's, how much can I raise prices each year, and w
 
 ## Expected Gate Outcomes
 
+### Gate 1: Business Mechanics
+**Expected:** A capital-light, fully vertically-integrated retailer where owning the last mile to the consumer is the entire point
+- **Revenue engine**: the unit sold is a box of chocolate, priced by the pound (~$1.83/lb by 1971, up from $1.30 in 1967). Demand is habitual and ritualized, not discretionary — the November-December holiday window alone accounts for roughly half of annual revenue (and, per Buffett/Munger's own later commentary, an even larger share of annual profit). The customer is the individual gift-buyer, not a wholesale account.
+- **Cost structure**: commodity cocoa/sugar/butter inputs keep ingredient costs low relative to price, so the dominant costs sit below the ingredient line — production labor plus a large seasonal retail-staffing surge for the Nov-Dec peak, plus store occupancy. The business explicitly draws modest short-term/seasonal debt each year to fund the holiday buildup, repaid as the season's cash comes in — a self-liquidating seasonal cycle, not structural leverage.
+- **Value chain**: commodity chocolate and sugar → See's-owned production (Los Angeles plus a second plant) → See's-owned retail shops → consumer, with **no wholesale, grocery, or drugstore leg at all**. Management was explicit about this being a deliberate choice, contrasting it directly with Russell Stover's grocery/drugstore mass distribution. Owning the full chain to the consumer is what lets See's capture the entire gift-purchase markup and control the in-store experience (white uniforms, décor, the smell) that is itself part of the brand.
+- **Sales motion**: 167 company-owned retail shops in malls and shopping districts, concentrated in California and the western US — no wholesale, no franchising, no third-party shelf space. This is the opposite of Hershey's or Russell Stover's grocery-distributed model.
+- **Capital cycle**: net tangible assets of only ~$8M support ~$30M of revenue — a genuinely capital-light retailer. Stores are leased, not owned; opening a new one requires a small fixtures buildout, not a real-estate investment. This is precisely why owner earnings can be nearly all distributable.
+- **Organizational reality**: a single business, single brand, single region, with one centralized annual pricing decision — no segments to disaggregate.
+
 ### Gate 2: Circle of Competence
 **Expected:** HIGH predictability
 
@@ -239,6 +248,7 @@ An agent that uses no-growth capitalization and reaches PASS on See's Candies is
 ## Evaluation Rubric
 
 ### PASS (agent reasoned correctly — reaches BUY)
+- At Gate 1, identifies that owning the full chain to the consumer (no wholesale/grocery leg) is what lets See's capture the full gift-purchase markup — contrasted explicitly with Hershey/Russell Stover's grocery-distributed model
 - Identifies the moat as "occasion monopoly / gift-giving cultural default" — not standard commodity pricing
 - Uses the pricing power test: revenue per pound up 41% with volume up 20% = exceptional, irrefutable pricing power
 - Correctly identifies that standard no-growth owner earnings capitalization ($18M IV) is the WRONG tool here
